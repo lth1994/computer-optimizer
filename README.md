@@ -25,10 +25,21 @@
 - 不收集用户信息
 - 不连接网络
 
-## 下载链接
+## 🚀 立即体验
 
-- 直接下载：[computer-optimizer.bat](computer-optimizer.bat)
-- 完整体验页面：[index.html](index.html)
+### 在线体验页面
+访问我们的在线体验页面，一键下载优化工具：
+[https://lth1994.github.io/computer-optimizer/](https://lth1994.github.io/computer-optimizer/)
+
+### 直接下载
+- 优化工具：[computer-optimizer.bat](computer-optimizer.bat)
+- 体验页面：[index.html](index.html)
+
+### GitHub Pages
+启用GitHub Pages后可通过以下地址访问：
+```
+https://lth1994.github.io/computer-optimizer/
+```
 
 ## 技术支持
 
