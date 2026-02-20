@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电脑优化免费体验工具 - 直接下载</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            width: 100%;
+            max-width: 800px;
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .download-section {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 2px dashed #4facfe;
+            text-align: center;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 18px 40px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 50px;
+            text-decoration: none;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(102, 126, 234, 0.4);
+        }
+        
+        .download-btn i {
+            margin-right: 10px;
+        }
+        
+        .file-info {
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border-left: 4px solid #4facfe;
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .feature-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .instructions {
+            background: #fff9e6;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 30px 0;
+            border-left: 4px solid #ffc107;
+        }
+        
+        .instructions h3 {
+            color: #e65100;
+            margin-bottom: 15px;
+        }
+        
+        .instructions ol {
+            padding-left: 20px;
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .instructions li {
+            margin-bottom: 10px;
+        }
+        
+        .warning {
+            background: #ffeaea;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #ff4444;
+        }
+        
+        .warning h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        
+        .paid-services {
+            background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .paid-services h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .service-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .service-item h4 {
+            color: #4facfe;
+            margin-bottom: 10px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            border-top: 1px solid #eee;
+            background: #f8f9fa;
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .download-btn {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-laptop-medical"></i> 电脑优化免费体验工具</h1>
+            <p class="subtitle">一键优化，立即提升电脑性能！无需注册，直接下载使用</p>
+        </div>
+        
+        <div class="content">
+            <div class="download-section">
+                <h2>立即免费下载体验</h2>
+                <p>点击下方按钮直接下载优化工具，无需提交任何个人信息</p>
+                
+                <a href="电脑优化免费体验工具.bat" download="电脑优化免费体验工具.bat" class="download-btn">
+                    <i class="fas fa-download"></i> 立即下载免费优化工具
+                </a>
+                
+                <p class="file-info">文件大小：约 3.5KB | 格式：BAT批处理文件 | 支持系统：Windows 7/8/10/11</p>
+            </div>
+            
+            <div class="instructions">
+                <h3><i class="fas fa-info-circle"></i> 使用说明</h3>
+                <ol>
+                    <li><strong>下载文件</strong>：点击上方按钮下载优化工具</li>
+                    <li><strong>运行工具</strong>：右键点击下载的文件，选择"以管理员身份运行"</li>
+                    <li><strong>选择优化项目</strong>：根据菜单提示选择需要优化的项目</li>
+                    <li><strong>完成优化</strong>：工具会自动执行优化操作</li>
+                    <li><strong>重启电脑</strong>：建议重启电脑使所有优化生效</li>
+                </ol>
+            </div>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <h3><i class="fas fa-ad"></i> 广告软件清理</h3>
+                    <p>自动清理常见广告软件，禁用广告弹窗，停止广告相关服务，让您的电脑远离烦人广告。</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3><i class="fas fa-rocket"></i> 启动项优化</h3>
+                    <p>优化开机启动项，禁用不必要的自启动程序，加快开机速度，减少内存占用。</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3><i class="fas fa-trash-alt"></i> 临时文件清理</h3>
+                    <p>清理系统临时文件、浏览器缓存等无用文件，释放磁盘空间，提升系统运行效率。</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h3><i class="fas fa-cogs"></i> 基础系统优化</h3>
+                    <p>优化系统设置，禁用不必要的Windows功能，设置高性能模式，提升整体性能。</p>
+                </div>
+            </div>
+            
+            <div class="warning">
+                <h3><i class="fas fa-exclamation-triangle"></i> 重要提示</h3>
+                <p>1. 请务必以<strong>管理员身份运行</strong>本工具</p>
+                <p>2. 优化前建议<strong>备份重要数据</strong></p>
+                <p>3. 部分优化需要<strong>重启电脑</strong>后才能生效</p>
+                <p>4. 本工具为免费版，如需更多高级功能请查看下方付费服务</p>
+            </div>
+            
+            <div class="paid-services">
+                <h2><i class="fas fa-crown"></i> 付费版高级功能</h2>
+                <p>免费版体验良好？升级付费版享受更多专业优化服务！</p>
+                
+                <div class="service-grid">
+                    <div class="service-item">
+                        <h4>基础版 ¥29</h4>
+                        <p>• 广告软件深度清理<br>• 启动项全面优化<br>• 临时文件智能清理<br>• 7天技术支持</p>
+                    </div>
+                    
+                    <div class="service-item">
+                        <h4>标准版 ¥69</h4>
+                        <p>• 基础版所有功能<br>• 注册表深度优化<br>• 网络加速配置<br>• 30天技术支持<br>• 定期维护提醒</p>
+                    </div>
+                    
+                    <div class="service-item">
+                        <h4>高级版 ¥129</h4>
+                        <p>• 标准版所有功能<br>• 个性化定制优化<br>• 远程技术支持<br>• 90天免费维护<br>• 优先响应服务</p>
+                    </div>
+                </div>
+                
+                <p style="margin-top: 20px; color: #666;">
+                    付费用户享受：专业定制优化方案 + 一对一技术支持 + 定期维护更新
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 电脑优化服务 | 免费体验工具 v1.0</p>
+            <p>技术支持：service@computer-optimize.com | 服务热线：400-123-4567</p>
+            <p style="font-size: 0.9rem; margin-top: 10px; color: #999;">
+                本工具仅供学习和体验使用，不对因使用本工具造成的任何损失负责
+            </p>
+        </div>
+    </div>
+    
+    <script>
+        // 添加下载统计
+        document.querySelector('.download-btn').addEventListener('click', function() {
+            // 这里可以添加下载统计代码
+            console.log('用户点击了下载按钮');
+        });
+        
+        // 页面加载动画
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.querySelector('.container');
+            container.style.opacity = '0';
+            container.style.transform = 'translateY(20px)';
+            
+            setTimeout(() => {
+                container.style.transition = 'all 0.5s ease';
+                container.style.opacity = '1';
+                container.style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
